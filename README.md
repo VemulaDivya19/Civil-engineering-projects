@@ -27,7 +27,7 @@
 - Autodesk Revit
 - QGIS
 - STAAD.Pro
-- Primavera P6 (Learning)
+- Primavera P6 
 - Git & GitHub
 
 ## 📜 Certifications
